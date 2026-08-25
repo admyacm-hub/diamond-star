@@ -51,7 +51,6 @@
     <!-- Header Principal -->
     <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <!-- Logotipo -->
             <a href="#" class="flex items-center gap-3 group">
                 <div class="w-12 h-12 bg-gradient-to-br from-brandBlue to-slate-900 rounded-xl flex items-center justify-center text-brandGold font-black text-xl shadow-lg border border-brandGold/40 group-hover:scale-105 transition">
                     DS
@@ -62,7 +61,6 @@
                 </div>
             </a>
 
-            <!-- Navegação Desktop -->
             <nav class="hidden md:flex items-center gap-8 font-semibold text-sm text-slate-700">
                 <a href="#" class="text-brandBlue hover:text-brandGold transition">Início</a>
                 <a href="#produtos" class="hover:text-brandGold transition">Catálogo</a>
@@ -70,15 +68,12 @@
                 <a href="#contacto" class="hover:text-brandGold transition">Contacto & Suporte</a>
             </nav>
 
-            <!-- Ações -->
             <div class="flex items-center gap-3">
-                <!-- Botão Carrinho -->
                 <button onclick="toggleCart()" class="relative p-2.5 bg-slate-100 hover:bg-slate-200 text-slate-800 rounded-xl transition flex items-center gap-2">
                     <i class="fa-solid fa-cart-shopping text-lg text-brandBlue"></i>
                     <span id="cart-badge" class="absolute -top-1 -right-1 bg-brandGold text-brandBlue font-extrabold text-xs w-5 h-5 rounded-full flex items-center justify-center shadow-md">0</span>
                 </button>
 
-                <!-- WhatsApp CTA -->
                 <a href="https://wa.me/244930857877?text=Olá,%20gostaria%20de%20obter%20informações%20sobre%20os%20produtos%20da%20Diamondstar." target="_blank" class="hidden sm:inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2.5 rounded-xl text-sm font-bold shadow-md shadow-emerald-600/20 transition">
                     <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp
                 </a>
@@ -117,13 +112,13 @@
                         Destaque 🇦🇺
                     </div>
                     <div class="h-60 rounded-2xl overflow-hidden mb-5 border border-slate-700/60 shadow-inner">
-                        <img src="watermarked_img_14800321252643743060.jpg" alt="Workstation EliteBook Pro" class="w-full h-full object-cover transform hover:scale-105 transition duration-500">
+                        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80" alt="Workstation EliteBook Pro" class="w-full h-full object-cover transform hover:scale-105 transition duration-500">
                     </div>
                     <h3 class="text-lg font-bold text-white mb-1">Workstation EliteBook Pro</h3>
                     <p class="text-xs text-slate-400 mb-4">Processador Intel Core i7, 16GB RAM, SSD NVMe 512GB e certificação rigorosa.</p>
                     <div class="flex justify-between items-center pt-3 border-t border-slate-800">
                         <span class="text-xl font-black text-brandGold">KZ 850.000</span>
-                        <button onclick="quickAddToCart('Workstation EliteBook Pro', 850000, 'watermarked_img_14800321252643743060.jpg')" class="bg-brandGold hover:bg-brandGoldHover text-brandBlue px-4 py-2 rounded-xl text-xs font-extrabold transition shadow">
+                        <button onclick="quickAddToCart('Workstation EliteBook Pro', 850000, 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80')" class="bg-brandGold hover:bg-brandGoldHover text-brandBlue px-4 py-2 rounded-xl text-xs font-extrabold transition shadow">
                             Adicionar
                         </button>
                     </div>
@@ -139,7 +134,6 @@
                 <span class="text-brandGold font-bold text-xs tracking-widest uppercase">Inventário Verificado</span>
                 <h2 class="text-3xl font-black text-brandBlue mt-1">Catálogo de Eletrónicos</h2>
             </div>
-            <!-- Filtros por Categoria -->
             <div class="flex flex-wrap gap-2" id="filter-buttons">
                 <button onclick="filterProducts('all')" class="filter-btn bg-brandBlue text-white px-4 py-2 rounded-xl text-xs font-bold shadow transition">Todos</button>
                 <button onclick="filterProducts('computadores')" class="filter-btn bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 px-4 py-2 rounded-xl text-xs font-bold transition">Computadores</button>
@@ -148,14 +142,13 @@
             </div>
         </div>
 
-        <!-- Grelha de Produtos -->
         <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             <!-- Produto 1 -->
             <div class="product-card bg-white rounded-3xl border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col justify-between group" data-category="computadores">
                 <div>
                     <div class="h-60 bg-slate-100 overflow-hidden relative">
                         <span class="absolute top-3 left-3 z-10 bg-brandBlue text-brandGold text-[10px] font-extrabold px-3 py-1 rounded-md shadow uppercase tracking-wider">🇦🇺 Origem Australiana</span>
-                        <img src="watermarked_img_14800321252643743060.jpg" alt="Workstation EliteBook Pro" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80" alt="Workstation EliteBook Pro" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                     </div>
                     <div class="p-6">
                         <span class="text-[11px] text-slate-400 font-bold uppercase tracking-wider">Computadores & Laptops</span>
@@ -175,7 +168,7 @@
                         <span class="text-[10px] text-slate-400 uppercase block font-bold">Preço Final</span>
                         <span class="text-xl font-black text-brandBlue">KZ 850.000</span>
                     </div>
-                    <button onclick="addToCart('Workstation EliteBook Pro', 850000, 'watermarked_img_14800321252643743060.jpg')" class="bg-brandBlue hover:bg-slate-900 text-white px-4 py-2.5 rounded-xl text-xs font-bold transition shadow flex items-center gap-1.5">
+                    <button onclick="addToCart('Workstation EliteBook Pro', 850000, 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80')" class="bg-brandBlue hover:bg-slate-900 text-white px-4 py-2.5 rounded-xl text-xs font-bold transition shadow flex items-center gap-1.5">
                         <i class="fa-solid fa-cart-plus text-brandGold"></i> Adicionar
                     </button>
                 </div>
@@ -186,7 +179,7 @@
                 <div>
                     <div class="h-60 bg-slate-100 overflow-hidden relative">
                         <span class="absolute top-3 left-3 z-10 bg-brandBlue text-brandGold text-[10px] font-extrabold px-3 py-1 rounded-md shadow uppercase tracking-wider">🇦🇺 Origem Australiana</span>
-                        <img src="watermarked_img_6398495296119995578.jpg" alt="Multifuncional Laser Comercial" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <img src="https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=800&q=80" alt="Multifuncional Laser Comercial" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                     </div>
                     <div class="p-6">
                         <span class="text-[11px] text-slate-400 font-bold uppercase tracking-wider">Impressoras & Multifuncionais</span>
@@ -204,7 +197,7 @@
                         <span class="text-[10px] text-slate-400 uppercase block font-bold">Preço Final</span>
                         <span class="text-xl font-black text-brandBlue">KZ 420.000</span>
                     </div>
-                    <button onclick="addToCart('Multifuncional Laser Comercial', 420000, 'watermarked_img_6398495296119995578.jpg')" class="bg-brandBlue hover:bg-slate-900 text-white px-4 py-2.5 rounded-xl text-xs font-bold transition shadow flex items-center gap-1.5">
+                    <button onclick="addToCart('Multifuncional Laser Comercial', 420000, 'https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=800&q=80')" class="bg-brandBlue hover:bg-slate-900 text-white px-4 py-2.5 rounded-xl text-xs font-bold transition shadow flex items-center gap-1.5">
                         <i class="fa-solid fa-cart-plus text-brandGold"></i> Adicionar
                     </button>
                 </div>
@@ -215,7 +208,7 @@
                 <div>
                     <div class="h-60 bg-slate-100 overflow-hidden relative">
                         <span class="absolute top-3 left-3 z-10 bg-brandBlue text-brandGold text-[10px] font-extrabold px-3 py-1 rounded-md shadow uppercase tracking-wider">🇦🇺 Origem Australiana</span>
-                        <img src="watermarked_img_2262113967555535910.jpg" alt="Desktop Corporativo Core i5" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=80" alt="Desktop Corporativo Core i5" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                     </div>
                     <div class="p-6">
                         <span class="text-[11px] text-slate-400 font-bold uppercase tracking-wider">Computadores & Desktops</span>
@@ -235,7 +228,7 @@
                         <span class="text-[10px] text-slate-400 uppercase block font-bold">Preço Final</span>
                         <span class="text-xl font-black text-brandBlue">KZ 650.000</span>
                     </div>
-                    <button onclick="addToCart('Desktop Corporativo Core i5', 650000, 'watermarked_img_2262113967555535910.jpg')" class="bg-brandBlue hover:bg-slate-900 text-white px-4 py-2.5 rounded-xl text-xs font-bold transition shadow flex items-center gap-1.5">
+                    <button onclick="addToCart('Desktop Corporativo Core i5', 650000, 'https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=80')" class="bg-brandBlue hover:bg-slate-900 text-white px-4 py-2.5 rounded-xl text-xs font-bold transition shadow flex items-center gap-1.5">
                         <i class="fa-solid fa-cart-plus text-brandGold"></i> Adicionar
                     </button>
                 </div>
@@ -333,7 +326,6 @@
                     </button>
                 </div>
                 <div id="cart-items" class="flex-1 overflow-y-auto p-6 space-y-4 divide-y divide-slate-100">
-                    <!-- Itens inseridos via JavaScript -->
                     <p class="text-slate-400 text-sm text-center py-12">O seu carrinho está vazio.</p>
                 </div>
                 <div class="p-6 bg-slate-50 border-t border-slate-200 space-y-4">
@@ -395,7 +387,7 @@
                         <button onclick="alert('Funcionalidade de Adicionar Produto simulada com sucesso!')" class="bg-brandBlue text-white px-4 py-2.5 rounded-xl text-xs font-bold shadow hover:bg-slate-900 transition">
                             <i class="fa-solid fa-plus text-brandGold mr-1.5"></i> Adicionar Novo Eletrónico
                         </button>
-                        <button onclick="alert('Exportação de Relatório Financeiro (PDF/Excel) gerada com sucesso!')" class="bg-slate-100 hover:bg-slate-200 text-slate-800 px-4 py-2.5 rounded-xl text-xs font-bold transition border border-slate-200">
+                        <button onclick="alert('Exportação de Relatório Financeiro gerada com sucesso!')" class="bg-slate-100 hover:bg-slate-200 text-slate-800 px-4 py-2.5 rounded-xl text-xs font-bold transition border border-slate-200">
                             <i class="fa-solid fa-file-excel text-emerald-600 mr-1.5"></i> Exportar Relatório Financeiro
                         </button>
                         <button onclick="alert('Sincronização com ERP e WhatsApp Concluída.')" class="bg-slate-100 hover:bg-slate-200 text-slate-800 px-4 py-2.5 rounded-xl text-xs font-bold transition border border-slate-200">
